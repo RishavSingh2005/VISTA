@@ -1,0 +1,26 @@
+{
+  "total_rejected": 2,
+  "rejection_counts": {
+    "ambiguous_spatial_alignment": 1,
+    "unanswerable_standard_task": 2,
+    "ambiguous_nearest_tie": 1
+  },
+  "rejected_results": [
+    {
+      "task_id": "scene_open_staging_medium_105__spatial_worker_forklift_lr",
+      "passed": false,
+      "rejection_reasons": [
+        "ambiguous_spatial_alignment",
+        "unanswerable_standard_task"
+      ]
+    },
+    {
+      "task_id": "scene_aisle_grid_high_115__dist_nearest_pallet",
+      "passed": false,
+      "rejection_reasons": [
+        "ambiguous_nearest_tie",
+        "unanswerable_standard_task"
+      ]
+    }
+  ]
+}

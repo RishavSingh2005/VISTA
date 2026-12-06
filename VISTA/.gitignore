@@ -1,0 +1,24 @@
+# Secrets -- never commit
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Large generated artifacts (regenerate with `python main.py build-dataset`)
+# Keep data/ tracked by default so graders can inspect the real generated
+# dataset without rerunning anything -- uncomment below only if you want a
+# clean repo and are relying on `build-dataset` to regenerate everything.
+# data/images/
+# data/scenes/
+# data/tasks/
+# data/results/*.db

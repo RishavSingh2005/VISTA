@@ -1,0 +1,879 @@
+{
+  "scene_id": "scene_aisle_grid_high_115__cf_rm_pallet_01",
+  "seed": 115,
+  "generator_version": "0.1.0",
+  "layout": "aisle_grid",
+  "complexity": "high",
+  "canvas": {
+    "width": 1024,
+    "height": 768,
+    "margin": 36,
+    "background_color": "#E5E7EB",
+    "wall_color": "#374151",
+    "brightness_factor": 1.0
+  },
+  "objects": [
+    {
+      "object_id": "walkway_01",
+      "category": "walkway",
+      "x": 512.0,
+      "y": 230.88,
+      "width": 809.2,
+      "height": 62.0,
+      "rotation_deg": 0.0,
+      "z_index": 0,
+      "label": "W1",
+      "attributes": {
+        "lane_id": "W1"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "lane_id": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "walkway_02",
+      "category": "walkway",
+      "x": 512.0,
+      "y": 384.0,
+      "width": 62.0,
+      "height": 570.72,
+      "rotation_deg": 0.0,
+      "z_index": 0,
+      "label": "W2",
+      "attributes": {
+        "lane_id": "W2"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "lane_id": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "safety_zone_01",
+      "category": "safety_zone",
+      "x": 587.6,
+      "y": 406.44,
+      "width": 183.0,
+      "height": 148.0,
+      "rotation_deg": 0.0,
+      "z_index": 0,
+      "label": "Z1",
+      "attributes": {
+        "zone_type": "loading"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "zone_type": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "safety_zone_02",
+      "category": "safety_zone",
+      "x": 238.74,
+      "y": 452.22,
+      "width": 197.0,
+      "height": 113.0,
+      "rotation_deg": 0.0,
+      "z_index": 0,
+      "label": "Z2",
+      "attributes": {
+        "zone_type": "restricted"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "zone_type": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "rack_01",
+      "category": "storage_rack",
+      "x": 243.27,
+      "y": 186.14,
+      "width": 190.0,
+      "height": 54.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "R1",
+      "attributes": {
+        "levels": 4
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "levels": false
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "rack_02",
+      "category": "storage_rack",
+      "x": 770.17,
+      "y": 185.56,
+      "width": 190.0,
+      "height": 54.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "R2",
+      "attributes": {
+        "levels": 3
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "levels": false
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "rack_03",
+      "category": "storage_rack",
+      "x": 244.44,
+      "y": 378.08,
+      "width": 190.0,
+      "height": 54.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "R3",
+      "attributes": {
+        "levels": 2
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "levels": false
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "rack_04",
+      "category": "storage_rack",
+      "x": 782.71,
+      "y": 386.03,
+      "width": 190.0,
+      "height": 54.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "R4",
+      "attributes": {
+        "levels": 3
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "levels": false
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "rack_05",
+      "category": "storage_rack",
+      "x": 253.91,
+      "y": 583.45,
+      "width": 190.0,
+      "height": 54.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "R5",
+      "attributes": {
+        "levels": 3
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "levels": false
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "rack_06",
+      "category": "storage_rack",
+      "x": 771.94,
+      "y": 575.84,
+      "width": 190.0,
+      "height": 54.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "R6",
+      "attributes": {
+        "levels": 3
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "levels": false
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "obstacle_01",
+      "category": "obstacle",
+      "x": 79.09,
+      "y": 74.31,
+      "width": 39.0,
+      "height": 46.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "O1",
+      "attributes": {
+        "obstacle_type": "pillar"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "obstacle_type": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "obstacle_02",
+      "category": "obstacle",
+      "x": 96.11,
+      "y": 632.87,
+      "width": 32.0,
+      "height": 41.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "O2",
+      "attributes": {
+        "obstacle_type": "pillar"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "obstacle_type": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "obstacle_03",
+      "category": "obstacle",
+      "x": 530.07,
+      "y": 170.98,
+      "width": 33.0,
+      "height": 36.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "O3",
+      "attributes": {
+        "obstacle_type": "pillar"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "obstacle_type": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "obstacle_04",
+      "category": "obstacle",
+      "x": 376.06,
+      "y": 100.29,
+      "width": 39.0,
+      "height": 43.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "O4",
+      "attributes": {
+        "obstacle_type": "pillar"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "obstacle_type": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "forklift_01",
+      "category": "forklift",
+      "x": 390.98,
+      "y": 318.25,
+      "width": 54.0,
+      "height": 34.0,
+      "rotation_deg": 270.0,
+      "z_index": 3,
+      "label": "F1",
+      "attributes": {
+        "color": "amber",
+        "carrying_load": false
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "color": true,
+        "carrying_load": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "forklift_02",
+      "category": "forklift",
+      "x": 345.09,
+      "y": 508.63,
+      "width": 54.0,
+      "height": 34.0,
+      "rotation_deg": 270.0,
+      "z_index": 3,
+      "label": "F2",
+      "attributes": {
+        "color": "amber",
+        "carrying_load": true
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "color": true,
+        "carrying_load": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "forklift_03",
+      "category": "forklift",
+      "x": 738.39,
+      "y": 484.91,
+      "width": 54.0,
+      "height": 34.0,
+      "rotation_deg": 0.0,
+      "z_index": 3,
+      "label": "F3",
+      "attributes": {
+        "color": "teal",
+        "carrying_load": false
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "color": true,
+        "carrying_load": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "pallet_01",
+      "category": "pallet",
+      "x": 825.45,
+      "y": 679.57,
+      "width": 44.0,
+      "height": 44.0,
+      "rotation_deg": 90.0,
+      "z_index": 1,
+      "label": "P1",
+      "attributes": {
+        "material": "red_plastic"
+      },
+      "exists": false,
+      "visibility": "visible",
+      "property_visibility": {
+        "material": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "pallet_02",
+      "category": "pallet",
+      "x": 924.54,
+      "y": 416.33,
+      "width": 44.0,
+      "height": 44.0,
+      "rotation_deg": 90.0,
+      "z_index": 1,
+      "label": "P2",
+      "attributes": {
+        "material": "red_plastic"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "material": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "pallet_03",
+      "category": "pallet",
+      "x": 748.07,
+      "y": 281.58,
+      "width": 44.0,
+      "height": 44.0,
+      "rotation_deg": 0.0,
+      "z_index": 1,
+      "label": "P3",
+      "attributes": {
+        "material": "red_plastic"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "material": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "pallet_04",
+      "category": "pallet",
+      "x": 435.4,
+      "y": 389.27,
+      "width": 44.0,
+      "height": 44.0,
+      "rotation_deg": 0.0,
+      "z_index": 1,
+      "label": "P4",
+      "attributes": {
+        "material": "blue_plastic"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "material": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "pallet_05",
+      "category": "pallet",
+      "x": 917.93,
+      "y": 573.36,
+      "width": 44.0,
+      "height": 44.0,
+      "rotation_deg": 90.0,
+      "z_index": 1,
+      "label": "P5",
+      "attributes": {
+        "material": "red_plastic"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "material": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "pallet_06",
+      "category": "pallet",
+      "x": 214.31,
+      "y": 255.31,
+      "width": 44.0,
+      "height": 44.0,
+      "rotation_deg": 90.0,
+      "z_index": 1,
+      "label": "P6",
+      "attributes": {
+        "material": "wood"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "material": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "pallet_07",
+      "category": "pallet",
+      "x": 120.86,
+      "y": 295.93,
+      "width": 44.0,
+      "height": 44.0,
+      "rotation_deg": 0.0,
+      "z_index": 1,
+      "label": "P7",
+      "attributes": {
+        "material": "red_plastic"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "material": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "pallet_08",
+      "category": "pallet",
+      "x": 453.0,
+      "y": 277.74,
+      "width": 44.0,
+      "height": 44.0,
+      "rotation_deg": 0.0,
+      "z_index": 1,
+      "label": "P8",
+      "attributes": {
+        "material": "wood"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "material": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "box_01",
+      "category": "box",
+      "x": 898.48,
+      "y": 681.52,
+      "width": 30.0,
+      "height": 30.0,
+      "rotation_deg": 90.0,
+      "z_index": 2,
+      "label": "B1",
+      "attributes": {
+        "color": "blue_fragile"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "color": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "box_02",
+      "category": "box",
+      "x": 371.79,
+      "y": 164.0,
+      "width": 32.0,
+      "height": 32.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "B2",
+      "attributes": {
+        "color": "red_hazard"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "color": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "box_03",
+      "category": "box",
+      "x": 899.02,
+      "y": 120.51,
+      "width": 31.0,
+      "height": 31.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "B3",
+      "attributes": {
+        "color": "red_hazard"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "color": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "box_04",
+      "category": "box",
+      "x": 560.33,
+      "y": 660.09,
+      "width": 27.0,
+      "height": 27.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "B4",
+      "attributes": {
+        "color": "cardboard"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "color": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "box_05",
+      "category": "box",
+      "x": 919.43,
+      "y": 290.35,
+      "width": 29.0,
+      "height": 29.0,
+      "rotation_deg": 90.0,
+      "z_index": 2,
+      "label": "B5",
+      "attributes": {
+        "color": "cardboard"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "color": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "box_06",
+      "category": "box",
+      "x": 901.73,
+      "y": 217.89,
+      "width": 31.0,
+      "height": 31.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "B6",
+      "attributes": {
+        "color": "red_hazard"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "color": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "box_07",
+      "category": "box",
+      "x": 841.07,
+      "y": 498.96,
+      "width": 29.0,
+      "height": 29.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "B7",
+      "attributes": {
+        "color": "cardboard"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "color": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "box_08",
+      "category": "box",
+      "x": 190.9,
+      "y": 458.18,
+      "width": 33.0,
+      "height": 33.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "B8",
+      "attributes": {
+        "color": "cardboard"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "color": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "box_09",
+      "category": "box",
+      "x": 483.64,
+      "y": 531.49,
+      "width": 30.0,
+      "height": 30.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "B9",
+      "attributes": {
+        "color": "red_hazard"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "color": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "box_10",
+      "category": "box",
+      "x": 225.28,
+      "y": 128.75,
+      "width": 26.0,
+      "height": 26.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "B10",
+      "attributes": {
+        "color": "blue_fragile"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "color": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "box_11",
+      "category": "box",
+      "x": 593.61,
+      "y": 195.08,
+      "width": 24.0,
+      "height": 24.0,
+      "rotation_deg": 90.0,
+      "z_index": 2,
+      "label": "B11",
+      "attributes": {
+        "color": "cardboard"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "color": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "box_12",
+      "category": "box",
+      "x": 361.61,
+      "y": 672.27,
+      "width": 28.0,
+      "height": 28.0,
+      "rotation_deg": 0.0,
+      "z_index": 2,
+      "label": "B12",
+      "attributes": {
+        "color": "blue_fragile"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "color": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "worker_01",
+      "category": "worker",
+      "x": 626.91,
+      "y": 602.93,
+      "width": 28.0,
+      "height": 28.0,
+      "rotation_deg": 0.0,
+      "z_index": 3,
+      "label": "K1",
+      "attributes": {
+        "has_helmet": true,
+        "helmet_color": "yellow"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "has_helmet": true,
+        "helmet_color": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "worker_02",
+      "category": "worker",
+      "x": 420.96,
+      "y": 591.7,
+      "width": 28.0,
+      "height": 28.0,
+      "rotation_deg": 270.0,
+      "z_index": 3,
+      "label": "K2",
+      "attributes": {
+        "has_helmet": false,
+        "helmet_color": "none"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "has_helmet": true,
+        "helmet_color": false
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "worker_03",
+      "category": "worker",
+      "x": 562.33,
+      "y": 231.12,
+      "width": 28.0,
+      "height": 28.0,
+      "rotation_deg": 0.0,
+      "z_index": 3,
+      "label": "K3",
+      "attributes": {
+        "has_helmet": false,
+        "helmet_color": "none"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "has_helmet": true,
+        "helmet_color": false
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "worker_04",
+      "category": "worker",
+      "x": 652.88,
+      "y": 496.04,
+      "width": 28.0,
+      "height": 28.0,
+      "rotation_deg": 0.0,
+      "z_index": 3,
+      "label": "K4",
+      "attributes": {
+        "has_helmet": true,
+        "helmet_color": "white"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "has_helmet": true,
+        "helmet_color": true
+      },
+      "occluded_by": null
+    },
+    {
+      "object_id": "worker_05",
+      "category": "worker",
+      "x": 817.9,
+      "y": 115.96,
+      "width": 28.0,
+      "height": 28.0,
+      "rotation_deg": 0.0,
+      "z_index": 3,
+      "label": "K5",
+      "attributes": {
+        "has_helmet": true,
+        "helmet_color": "white"
+      },
+      "exists": true,
+      "visibility": "visible",
+      "property_visibility": {
+        "has_helmet": true,
+        "helmet_color": true
+      },
+      "occluded_by": null
+    }
+  ],
+  "metadata": {
+    "num_objects": 42,
+    "layout": "aisle_grid",
+    "complexity": "high",
+    "counterfactual_type": "equivariance_object_removal"
+  }
+}

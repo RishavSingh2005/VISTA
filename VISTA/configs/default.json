@@ -1,0 +1,47 @@
+{
+  "generator_version": "0.1.0",
+  "canvas": {
+    "width": 1024,
+    "height": 768,
+    "margin": 36,
+    "background_color": "#E5E7EB",
+    "wall_color": "#374151"
+  },
+  "complexity_profiles": {
+    "low": {
+      "num_racks": 2,
+      "num_workers": 2,
+      "num_forklifts": 1,
+      "num_pallets": 3,
+      "num_boxes": 4,
+      "num_obstacles": 1,
+      "num_safety_zones": 1,
+      "num_walkways": 1
+    },
+    "medium": {
+      "num_racks": 4,
+      "num_workers": 3,
+      "num_forklifts": 2,
+      "num_pallets": 5,
+      "num_boxes": 7,
+      "num_obstacles": 2,
+      "num_safety_zones": 2,
+      "num_walkways": 2
+    },
+    "high": {
+      "num_racks": 6,
+      "num_workers": 5,
+      "num_forklifts": 3,
+      "num_pallets": 8,
+      "num_boxes": 12,
+      "num_obstacles": 4,
+      "num_safety_zones": 2,
+      "num_walkways": 2
+    }
+  },
+  "layouts": [
+    "aisle_grid",
+    "cross_dock",
+    "open_staging"
+  ]
+}

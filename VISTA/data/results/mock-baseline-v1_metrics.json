@@ -1,0 +1,202 @@
+{
+  "clean_gva": {
+    "gva": 0.0,
+    "correct": 0,
+    "total_valid": 30,
+    "total_errors": 0,
+    "ci_95": [
+      0.0,
+      0.1135
+    ]
+  },
+  "by_category": {
+    "distance_and_geometric": {
+      "gva": 0.0,
+      "correct": 0,
+      "total_valid": 3,
+      "total_errors": 0,
+      "ci_95": [
+        0.0,
+        0.5615
+      ]
+    },
+    "multi_condition": {
+      "gva": 0.0,
+      "correct": 0,
+      "total_valid": 3,
+      "total_errors": 0,
+      "ci_95": [
+        0.0,
+        0.5615
+      ]
+    },
+    "object_and_attribute": {
+      "gva": 0.0,
+      "correct": 0,
+      "total_valid": 8,
+      "total_errors": 0,
+      "ci_95": [
+        0.0,
+        0.3244
+      ]
+    },
+    "spatial_relationships": {
+      "gva": 0.0,
+      "correct": 0,
+      "total_valid": 4,
+      "total_errors": 0,
+      "ci_95": [
+        0.0,
+        0.4899
+      ]
+    },
+    "visibility_and_uncertainty": {
+      "gva": 0.0,
+      "correct": 0,
+      "total_valid": 6,
+      "total_errors": 0,
+      "ci_95": [
+        0.0,
+        0.3903
+      ]
+    },
+    "zone_and_path": {
+      "gva": 0.0,
+      "correct": 0,
+      "total_valid": 6,
+      "total_errors": 0,
+      "ci_95": [
+        0.0,
+        0.3903
+      ]
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "gva": 0.0,
+      "correct": 0,
+      "total_valid": 8,
+      "total_errors": 0,
+      "ci_95": [
+        0.0,
+        0.3244
+      ]
+    },
+    "hard": {
+      "gva": 0.0,
+      "correct": 0,
+      "total_valid": 9,
+      "total_errors": 0,
+      "ci_95": [
+        0.0,
+        0.2992
+      ]
+    },
+    "medium": {
+      "gva": 0.0,
+      "correct": 0,
+      "total_valid": 13,
+      "total_errors": 0,
+      "ci_95": [
+        0.0,
+        0.2281
+      ]
+    }
+  },
+  "counterfactual_ccs": {
+    "invariance": {
+      "total_pairs": 7,
+      "answer_preserved_count": 7,
+      "invariance_rate": 1.0
+    },
+    "equivariance": {
+      "total_pairs": 9,
+      "answer_updated_count": 0,
+      "change_sensitivity": 0.0,
+      "both_correct_rate": 0.0,
+      "mcnemar_p_value": null
+    }
+  },
+  "robustness": {
+    "rob_brightness_variation": {
+      "gva": 0.0,
+      "correct": 0,
+      "total_valid": 4,
+      "total_errors": 0,
+      "ci_95": [
+        0.0,
+        0.4899
+      ],
+      "retention_ratio": 0.0
+    },
+    "rob_gaussian_blur": {
+      "gva": 0.0,
+      "correct": 0,
+      "total_valid": 4,
+      "total_errors": 0,
+      "ci_95": [
+        0.0,
+        0.4899
+      ],
+      "retention_ratio": 0.0
+    },
+    "rob_gaussian_noise": {
+      "gva": 0.0,
+      "correct": 0,
+      "total_valid": 4,
+      "total_errors": 0,
+      "ci_95": [
+        0.0,
+        0.4899
+      ],
+      "retention_ratio": 0.0
+    },
+    "rob_partial_occlusion": {
+      "gva": 0.0,
+      "correct": 0,
+      "total_valid": 4,
+      "total_errors": 0,
+      "ci_95": [
+        0.0,
+        0.4899
+      ],
+      "retention_ratio": 0.0
+    },
+    "rob_resolution_reduction": {
+      "gva": 0.0,
+      "correct": 0,
+      "total_valid": 4,
+      "total_errors": 0,
+      "ci_95": [
+        0.0,
+        0.4899
+      ],
+      "retention_ratio": 0.0
+    },
+    "rob_visual_clutter": {
+      "gva": 0.0,
+      "correct": 0,
+      "total_valid": 4,
+      "total_errors": 0,
+      "ci_95": [
+        0.0,
+        0.4899
+      ],
+      "retention_ratio": 0.0
+    }
+  },
+  "evidence_uncertainty": {
+    "total_valid": 30,
+    "unanswerable_total": 3,
+    "answerable_total": 27,
+    "correct_abstention_rate": 0.0,
+    "unsupported_claim_rate": 1.0,
+    "incorrect_abstention_rate": 0.0,
+    "answerability_accuracy": 0.9
+  },
+  "image_dependence": {
+    "with_image_gva": 0.0,
+    "text_only_gva": 0.1,
+    "visual_gain": -0.1
+  }
+}

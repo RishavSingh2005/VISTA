@@ -1,0 +1,19 @@
+{
+  "experiment_name": "vista_benchmark_v1",
+  "num_base_scenes": 20,
+  "base_seed_start": 100,
+  "layouts": ["aisle_grid", "cross_dock", "open_staging"],
+  "complexities": ["low", "medium", "high"],
+  "robustness_transforms": [
+    "gaussian_blur",
+    "brightness_variation",
+    "partial_occlusion",
+    "visual_clutter",
+    "resolution_reduction",
+    "gaussian_noise"
+  ],
+  "default_model": "gemini-3.5-flash-lite",
+  "max_eval_tasks_per_run": 30,
+  "max_counterfactual_pairs_per_run": 16,
+  "max_robustness_tasks_per_transform": 8
+}

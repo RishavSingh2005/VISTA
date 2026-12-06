@@ -1,0 +1,3971 @@
+[
+  {
+    "task_id": "scene_aisle_grid_low_100__obj_count_pallet",
+    "scene_id": "scene_aisle_grid_low_100",
+    "seed": 100,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 3,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_100__obj_attr_forklift_color",
+    "scene_id": "scene_aisle_grid_low_100",
+    "seed": 100,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "red",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_100__spatial_worker_forklift_lr",
+    "scene_id": "scene_aisle_grid_low_100",
+    "seed": 100,
+    "split": "dev",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "left",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_100__dist_nearest_pallet",
+    "scene_id": "scene_aisle_grid_low_100",
+    "seed": 100,
+    "split": "dev",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_03",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_03"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 262.996,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_aisle_grid_low_100__zone_overlap_count",
+    "scene_id": "scene_aisle_grid_low_100",
+    "seed": 100,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 0,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_100__path_blocked_pallets",
+    "scene_id": "scene_aisle_grid_low_100",
+    "seed": 100,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P1 (pallet_01) and pallet P3 (pallet_03) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_03",
+      "rack_02"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_01",
+      "end_id": "pallet_03"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_100__multi_box_color_right",
+    "scene_id": "scene_aisle_grid_low_100",
+    "seed": 100,
+    "split": "dev",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'blue_fragile' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 1,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "box_01"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "blue_fragile",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_100__vis_rack_levels_unanswerable",
+    "scene_id": "scene_aisle_grid_low_100",
+    "seed": 100,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_100__vis_worker_helmet_check",
+    "scene_id": "scene_aisle_grid_low_100",
+    "seed": 100,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_101__obj_count_pallet",
+    "scene_id": "scene_cross_dock_low_101",
+    "seed": 101,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 3,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_101__obj_attr_forklift_color",
+    "scene_id": "scene_cross_dock_low_101",
+    "seed": 101,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "teal",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_101__spatial_worker_forklift_lr",
+    "scene_id": "scene_cross_dock_low_101",
+    "seed": 101,
+    "split": "dev",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "left",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_101__dist_nearest_pallet",
+    "scene_id": "scene_cross_dock_low_101",
+    "seed": 101,
+    "split": "dev",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_01",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_01"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 214.229,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_cross_dock_low_101__zone_overlap_count",
+    "scene_id": "scene_cross_dock_low_101",
+    "seed": 101,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 0,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_101__path_blocked_pallets",
+    "scene_id": "scene_cross_dock_low_101",
+    "seed": 101,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P2 (pallet_02) and pallet P3 (pallet_03) blocked by any solid object? Answer true or false.",
+    "ground_truth": false,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_02",
+      "pallet_03"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_02",
+      "end_id": "pallet_03"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_101__multi_box_color_right",
+    "scene_id": "scene_cross_dock_low_101",
+    "seed": 101,
+    "split": "dev",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'red_hazard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 1,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "box_01"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "red_hazard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_101__vis_rack_levels_unanswerable",
+    "scene_id": "scene_cross_dock_low_101",
+    "seed": 101,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_101__vis_worker_helmet_check",
+    "scene_id": "scene_cross_dock_low_101",
+    "seed": 101,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_102__obj_count_pallet",
+    "scene_id": "scene_open_staging_low_102",
+    "seed": 102,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 3,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_102__obj_attr_forklift_color",
+    "scene_id": "scene_open_staging_low_102",
+    "seed": 102,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "red",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_102__spatial_worker_forklift_lr",
+    "scene_id": "scene_open_staging_low_102",
+    "seed": 102,
+    "split": "dev",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "left",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_102__dist_nearest_pallet",
+    "scene_id": "scene_open_staging_low_102",
+    "seed": 102,
+    "split": "dev",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_01",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_01"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 202.918,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_open_staging_low_102__zone_overlap_count",
+    "scene_id": "scene_open_staging_low_102",
+    "seed": 102,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 1,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01",
+      "pallet_01"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_102__path_blocked_pallets",
+    "scene_id": "scene_open_staging_low_102",
+    "seed": 102,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P1 (pallet_01) and pallet P3 (pallet_03) blocked by any solid object? Answer true or false.",
+    "ground_truth": false,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_03"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_01",
+      "end_id": "pallet_03"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_102__multi_box_color_right",
+    "scene_id": "scene_open_staging_low_102",
+    "seed": 102,
+    "split": "dev",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'cardboard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 0,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "cardboard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_102__vis_rack_levels_unanswerable",
+    "scene_id": "scene_open_staging_low_102",
+    "seed": 102,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_102__vis_worker_helmet_check",
+    "scene_id": "scene_open_staging_low_102",
+    "seed": 102,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_103__obj_count_pallet",
+    "scene_id": "scene_aisle_grid_medium_103",
+    "seed": 103,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 5,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03",
+      "pallet_04",
+      "pallet_05"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_103__obj_attr_forklift_color",
+    "scene_id": "scene_aisle_grid_medium_103",
+    "seed": 103,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "red",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_103__spatial_worker_forklift_lr",
+    "scene_id": "scene_aisle_grid_medium_103",
+    "seed": 103,
+    "split": "dev",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "right",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_103__dist_nearest_pallet",
+    "scene_id": "scene_aisle_grid_medium_103",
+    "seed": 103,
+    "split": "dev",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_01",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_01"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 207.467,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_103__zone_overlap_count",
+    "scene_id": "scene_aisle_grid_medium_103",
+    "seed": 103,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 3,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01",
+      "obstacle_02",
+      "pallet_01",
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_103__path_blocked_pallets",
+    "scene_id": "scene_aisle_grid_medium_103",
+    "seed": 103,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P3 (pallet_03) and pallet P4 (pallet_04) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_03",
+      "pallet_04",
+      "pallet_02",
+      "rack_02"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_03",
+      "end_id": "pallet_04"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_103__multi_box_color_right",
+    "scene_id": "scene_aisle_grid_medium_103",
+    "seed": 103,
+    "split": "dev",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'cardboard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 2,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "box_01",
+      "box_07"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "cardboard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_103__vis_rack_levels_unanswerable",
+    "scene_id": "scene_aisle_grid_medium_103",
+    "seed": 103,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_103__vis_worker_helmet_check",
+    "scene_id": "scene_aisle_grid_medium_103",
+    "seed": 103,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": false,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_104__obj_count_pallet",
+    "scene_id": "scene_cross_dock_medium_104",
+    "seed": 104,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 5,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03",
+      "pallet_04",
+      "pallet_05"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_104__obj_attr_forklift_color",
+    "scene_id": "scene_cross_dock_medium_104",
+    "seed": 104,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "amber",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_104__spatial_worker_forklift_lr",
+    "scene_id": "scene_cross_dock_medium_104",
+    "seed": 104,
+    "split": "dev",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "left",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_104__dist_nearest_pallet",
+    "scene_id": "scene_cross_dock_medium_104",
+    "seed": 104,
+    "split": "dev",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_05",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_05"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 73.699,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_cross_dock_medium_104__zone_overlap_count",
+    "scene_id": "scene_cross_dock_medium_104",
+    "seed": 104,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 1,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01",
+      "pallet_01"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_104__path_blocked_pallets",
+    "scene_id": "scene_cross_dock_medium_104",
+    "seed": 104,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P3 (pallet_03) and pallet P4 (pallet_04) blocked by any solid object? Answer true or false.",
+    "ground_truth": false,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_03",
+      "pallet_04"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_03",
+      "end_id": "pallet_04"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_104__multi_box_color_right",
+    "scene_id": "scene_cross_dock_medium_104",
+    "seed": 104,
+    "split": "dev",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'red_hazard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 0,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "red_hazard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_104__vis_rack_levels_unanswerable",
+    "scene_id": "scene_cross_dock_medium_104",
+    "seed": 104,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_104__vis_worker_helmet_check",
+    "scene_id": "scene_cross_dock_medium_104",
+    "seed": 104,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_medium_105__obj_count_pallet",
+    "scene_id": "scene_open_staging_medium_105",
+    "seed": 105,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 5,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03",
+      "pallet_04",
+      "pallet_05"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_medium_105__obj_attr_forklift_color",
+    "scene_id": "scene_open_staging_medium_105",
+    "seed": 105,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "amber",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_medium_105__dist_nearest_pallet",
+    "scene_id": "scene_open_staging_medium_105",
+    "seed": 105,
+    "split": "dev",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_04",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_04"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 120.158,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_open_staging_medium_105__zone_overlap_count",
+    "scene_id": "scene_open_staging_medium_105",
+    "seed": 105,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 1,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01",
+      "rack_02"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_medium_105__path_blocked_pallets",
+    "scene_id": "scene_open_staging_medium_105",
+    "seed": 105,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P4 (pallet_04) and pallet P5 (pallet_05) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_04",
+      "pallet_05",
+      "forklift_01",
+      "pallet_02"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_04",
+      "end_id": "pallet_05"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_medium_105__multi_box_color_right",
+    "scene_id": "scene_open_staging_medium_105",
+    "seed": 105,
+    "split": "dev",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'red_hazard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 1,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "box_01"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "red_hazard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_medium_105__vis_rack_levels_unanswerable",
+    "scene_id": "scene_open_staging_medium_105",
+    "seed": 105,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_medium_105__vis_worker_helmet_check",
+    "scene_id": "scene_open_staging_medium_105",
+    "seed": 105,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": false,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_106__obj_count_pallet",
+    "scene_id": "scene_aisle_grid_high_106",
+    "seed": 106,
+    "split": "eval",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 8,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03",
+      "pallet_04",
+      "pallet_05",
+      "pallet_06",
+      "pallet_07",
+      "pallet_08"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_106__obj_attr_forklift_color",
+    "scene_id": "scene_aisle_grid_high_106",
+    "seed": 106,
+    "split": "eval",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "red",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_106__spatial_worker_forklift_lr",
+    "scene_id": "scene_aisle_grid_high_106",
+    "seed": 106,
+    "split": "eval",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "right",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_106__dist_nearest_pallet",
+    "scene_id": "scene_aisle_grid_high_106",
+    "seed": 106,
+    "split": "eval",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_07",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_07"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 254.142,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_aisle_grid_high_106__zone_overlap_count",
+    "scene_id": "scene_aisle_grid_high_106",
+    "seed": 106,
+    "split": "eval",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 3,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01",
+      "obstacle_01",
+      "pallet_07",
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_106__path_blocked_pallets",
+    "scene_id": "scene_aisle_grid_high_106",
+    "seed": 106,
+    "split": "eval",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P4 (pallet_04) and pallet P7 (pallet_07) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_04",
+      "pallet_07",
+      "pallet_01",
+      "rack_04"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_04",
+      "end_id": "pallet_07"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_106__multi_box_color_right",
+    "scene_id": "scene_aisle_grid_high_106",
+    "seed": 106,
+    "split": "eval",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'red_hazard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 4,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "box_01",
+      "box_02",
+      "box_04",
+      "box_10"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "red_hazard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_106__vis_rack_levels_unanswerable",
+    "scene_id": "scene_aisle_grid_high_106",
+    "seed": 106,
+    "split": "eval",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_106__vis_worker_helmet_check",
+    "scene_id": "scene_aisle_grid_high_106",
+    "seed": 106,
+    "split": "eval",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_107__obj_count_pallet",
+    "scene_id": "scene_cross_dock_high_107",
+    "seed": 107,
+    "split": "eval",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 8,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03",
+      "pallet_04",
+      "pallet_05",
+      "pallet_06",
+      "pallet_07",
+      "pallet_08"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_107__obj_attr_forklift_color",
+    "scene_id": "scene_cross_dock_high_107",
+    "seed": 107,
+    "split": "eval",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "red",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_107__spatial_worker_forklift_lr",
+    "scene_id": "scene_cross_dock_high_107",
+    "seed": 107,
+    "split": "eval",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "left",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_107__dist_nearest_pallet",
+    "scene_id": "scene_cross_dock_high_107",
+    "seed": 107,
+    "split": "eval",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_06",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_06"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 78.847,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_cross_dock_high_107__zone_overlap_count",
+    "scene_id": "scene_cross_dock_high_107",
+    "seed": 107,
+    "split": "eval",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 2,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01",
+      "box_08",
+      "forklift_02"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_107__path_blocked_pallets",
+    "scene_id": "scene_cross_dock_high_107",
+    "seed": 107,
+    "split": "eval",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P6 (pallet_06) and pallet P7 (pallet_07) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_06",
+      "pallet_07",
+      "box_03",
+      "forklift_01",
+      "forklift_02",
+      "obstacle_04",
+      "pallet_05",
+      "rack_05"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_06",
+      "end_id": "pallet_07"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_107__multi_box_color_right",
+    "scene_id": "scene_cross_dock_high_107",
+    "seed": 107,
+    "split": "eval",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'cardboard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 6,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "box_01",
+      "box_04",
+      "box_05",
+      "box_06",
+      "box_08",
+      "box_09"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "cardboard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_107__vis_rack_levels_unanswerable",
+    "scene_id": "scene_cross_dock_high_107",
+    "seed": 107,
+    "split": "eval",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_107__vis_worker_helmet_check",
+    "scene_id": "scene_cross_dock_high_107",
+    "seed": 107,
+    "split": "eval",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": false,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_108__obj_count_pallet",
+    "scene_id": "scene_open_staging_high_108",
+    "seed": 108,
+    "split": "held_out",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 8,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03",
+      "pallet_04",
+      "pallet_05",
+      "pallet_06",
+      "pallet_07",
+      "pallet_08"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_108__obj_attr_forklift_color",
+    "scene_id": "scene_open_staging_high_108",
+    "seed": 108,
+    "split": "held_out",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "red",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_108__spatial_worker_forklift_lr",
+    "scene_id": "scene_open_staging_high_108",
+    "seed": 108,
+    "split": "held_out",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "right",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_108__dist_nearest_pallet",
+    "scene_id": "scene_open_staging_high_108",
+    "seed": 108,
+    "split": "held_out",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_04",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_04"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 104.761,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_open_staging_high_108__zone_overlap_count",
+    "scene_id": "scene_open_staging_high_108",
+    "seed": 108,
+    "split": "held_out",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 4,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01",
+      "box_02",
+      "forklift_02",
+      "forklift_03",
+      "obstacle_02"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_108__path_blocked_pallets",
+    "scene_id": "scene_open_staging_high_108",
+    "seed": 108,
+    "split": "held_out",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P4 (pallet_04) and pallet P5 (pallet_05) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_04",
+      "pallet_05",
+      "box_01",
+      "box_06",
+      "forklift_03"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_04",
+      "end_id": "pallet_05"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_108__multi_box_color_right",
+    "scene_id": "scene_open_staging_high_108",
+    "seed": 108,
+    "split": "held_out",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'cardboard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 4,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "box_01",
+      "box_02",
+      "box_05",
+      "box_12"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "cardboard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_108__vis_rack_levels_unanswerable",
+    "scene_id": "scene_open_staging_high_108",
+    "seed": 108,
+    "split": "held_out",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_108__vis_worker_helmet_check",
+    "scene_id": "scene_open_staging_high_108",
+    "seed": 108,
+    "split": "held_out",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_109__obj_count_pallet",
+    "scene_id": "scene_aisle_grid_low_109",
+    "seed": 109,
+    "split": "held_out",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 3,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_109__obj_attr_forklift_color",
+    "scene_id": "scene_aisle_grid_low_109",
+    "seed": 109,
+    "split": "held_out",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "red",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_109__spatial_worker_forklift_lr",
+    "scene_id": "scene_aisle_grid_low_109",
+    "seed": 109,
+    "split": "held_out",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "left",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_109__dist_nearest_pallet",
+    "scene_id": "scene_aisle_grid_low_109",
+    "seed": 109,
+    "split": "held_out",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_02",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_02"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 212.331,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_aisle_grid_low_109__zone_overlap_count",
+    "scene_id": "scene_aisle_grid_low_109",
+    "seed": 109,
+    "split": "held_out",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 0,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_109__path_blocked_pallets",
+    "scene_id": "scene_aisle_grid_low_109",
+    "seed": 109,
+    "split": "held_out",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P1 (pallet_01) and pallet P3 (pallet_03) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_03",
+      "rack_02"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_01",
+      "end_id": "pallet_03"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_109__multi_box_color_right",
+    "scene_id": "scene_aisle_grid_low_109",
+    "seed": 109,
+    "split": "held_out",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'red_hazard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 0,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "red_hazard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_109__vis_rack_levels_unanswerable",
+    "scene_id": "scene_aisle_grid_low_109",
+    "seed": 109,
+    "split": "held_out",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_109__vis_worker_helmet_check",
+    "scene_id": "scene_aisle_grid_low_109",
+    "seed": 109,
+    "split": "held_out",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": false,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_110__obj_count_pallet",
+    "scene_id": "scene_cross_dock_low_110",
+    "seed": 110,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 3,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_110__obj_attr_forklift_color",
+    "scene_id": "scene_cross_dock_low_110",
+    "seed": 110,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "red",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_110__spatial_worker_forklift_lr",
+    "scene_id": "scene_cross_dock_low_110",
+    "seed": 110,
+    "split": "dev",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "right",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_110__dist_nearest_pallet",
+    "scene_id": "scene_cross_dock_low_110",
+    "seed": 110,
+    "split": "dev",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_02",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_02"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 306.854,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_cross_dock_low_110__zone_overlap_count",
+    "scene_id": "scene_cross_dock_low_110",
+    "seed": 110,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 1,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01",
+      "pallet_01"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_110__path_blocked_pallets",
+    "scene_id": "scene_cross_dock_low_110",
+    "seed": 110,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P1 (pallet_01) and pallet P2 (pallet_02) blocked by any solid object? Answer true or false.",
+    "ground_truth": false,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_01",
+      "end_id": "pallet_02"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_110__multi_box_color_right",
+    "scene_id": "scene_cross_dock_low_110",
+    "seed": 110,
+    "split": "dev",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'cardboard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 3,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "box_01",
+      "box_03",
+      "box_04"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "cardboard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_110__vis_rack_levels_unanswerable",
+    "scene_id": "scene_cross_dock_low_110",
+    "seed": 110,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_110__vis_worker_helmet_check",
+    "scene_id": "scene_cross_dock_low_110",
+    "seed": 110,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_111__obj_count_pallet",
+    "scene_id": "scene_open_staging_low_111",
+    "seed": 111,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 3,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_111__obj_attr_forklift_color",
+    "scene_id": "scene_open_staging_low_111",
+    "seed": 111,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "teal",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_111__spatial_worker_forklift_lr",
+    "scene_id": "scene_open_staging_low_111",
+    "seed": 111,
+    "split": "dev",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "right",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_111__dist_nearest_pallet",
+    "scene_id": "scene_open_staging_low_111",
+    "seed": 111,
+    "split": "dev",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_01",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_01"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 232.793,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_open_staging_low_111__zone_overlap_count",
+    "scene_id": "scene_open_staging_low_111",
+    "seed": 111,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 2,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01",
+      "box_01",
+      "pallet_01"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_111__path_blocked_pallets",
+    "scene_id": "scene_open_staging_low_111",
+    "seed": 111,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P2 (pallet_02) and pallet P3 (pallet_03) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_02",
+      "pallet_03",
+      "box_02",
+      "obstacle_01"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_02",
+      "end_id": "pallet_03"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_111__multi_box_color_right",
+    "scene_id": "scene_open_staging_low_111",
+    "seed": 111,
+    "split": "dev",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'cardboard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 2,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "box_01",
+      "box_03"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "cardboard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_111__vis_rack_levels_unanswerable",
+    "scene_id": "scene_open_staging_low_111",
+    "seed": 111,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_low_111__vis_worker_helmet_check",
+    "scene_id": "scene_open_staging_low_111",
+    "seed": 111,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": false,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_112__obj_count_pallet",
+    "scene_id": "scene_aisle_grid_medium_112",
+    "seed": 112,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 5,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03",
+      "pallet_04",
+      "pallet_05"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_112__obj_attr_forklift_color",
+    "scene_id": "scene_aisle_grid_medium_112",
+    "seed": 112,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "amber",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_112__spatial_worker_forklift_lr",
+    "scene_id": "scene_aisle_grid_medium_112",
+    "seed": 112,
+    "split": "dev",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "left",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_112__dist_nearest_pallet",
+    "scene_id": "scene_aisle_grid_medium_112",
+    "seed": 112,
+    "split": "dev",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_05",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_05"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 91.982,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_112__zone_overlap_count",
+    "scene_id": "scene_aisle_grid_medium_112",
+    "seed": 112,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 1,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01",
+      "rack_04"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_112__path_blocked_pallets",
+    "scene_id": "scene_aisle_grid_medium_112",
+    "seed": 112,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P1 (pallet_01) and pallet P3 (pallet_03) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_03",
+      "box_03",
+      "rack_03"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_01",
+      "end_id": "pallet_03"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_112__multi_box_color_right",
+    "scene_id": "scene_aisle_grid_medium_112",
+    "seed": 112,
+    "split": "dev",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'blue_fragile' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 5,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "box_01",
+      "box_02",
+      "box_03",
+      "box_04",
+      "box_06"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "blue_fragile",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_112__vis_rack_levels_unanswerable",
+    "scene_id": "scene_aisle_grid_medium_112",
+    "seed": 112,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_medium_112__vis_worker_helmet_check",
+    "scene_id": "scene_aisle_grid_medium_112",
+    "seed": 112,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": false,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_113__obj_count_pallet",
+    "scene_id": "scene_cross_dock_medium_113",
+    "seed": 113,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 5,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03",
+      "pallet_04",
+      "pallet_05"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_113__obj_attr_forklift_color",
+    "scene_id": "scene_cross_dock_medium_113",
+    "seed": 113,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "amber",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_113__spatial_worker_forklift_lr",
+    "scene_id": "scene_cross_dock_medium_113",
+    "seed": 113,
+    "split": "dev",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "left",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_113__dist_nearest_pallet",
+    "scene_id": "scene_cross_dock_medium_113",
+    "seed": 113,
+    "split": "dev",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_01",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_01"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 210.567,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_cross_dock_medium_113__zone_overlap_count",
+    "scene_id": "scene_cross_dock_medium_113",
+    "seed": 113,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 2,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01",
+      "box_04",
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_113__path_blocked_pallets",
+    "scene_id": "scene_cross_dock_medium_113",
+    "seed": 113,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P2 (pallet_02) and pallet P3 (pallet_03) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_02",
+      "pallet_03",
+      "box_02",
+      "box_05",
+      "worker_01",
+      "worker_02"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_02",
+      "end_id": "pallet_03"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_113__multi_box_color_right",
+    "scene_id": "scene_cross_dock_medium_113",
+    "seed": 113,
+    "split": "dev",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'cardboard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 1,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "box_01"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "cardboard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_113__vis_rack_levels_unanswerable",
+    "scene_id": "scene_cross_dock_medium_113",
+    "seed": 113,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_medium_113__vis_worker_helmet_check",
+    "scene_id": "scene_cross_dock_medium_113",
+    "seed": 113,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": false,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_medium_114__obj_count_pallet",
+    "scene_id": "scene_open_staging_medium_114",
+    "seed": 114,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 5,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03",
+      "pallet_04",
+      "pallet_05"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_medium_114__obj_attr_forklift_color",
+    "scene_id": "scene_open_staging_medium_114",
+    "seed": 114,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "amber",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_medium_114__spatial_worker_forklift_lr",
+    "scene_id": "scene_open_staging_medium_114",
+    "seed": 114,
+    "split": "dev",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "right",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_medium_114__dist_nearest_pallet",
+    "scene_id": "scene_open_staging_medium_114",
+    "seed": 114,
+    "split": "dev",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_04",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_04"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 79.398,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_open_staging_medium_114__zone_overlap_count",
+    "scene_id": "scene_open_staging_medium_114",
+    "seed": 114,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 1,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01",
+      "box_05"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_medium_114__path_blocked_pallets",
+    "scene_id": "scene_open_staging_medium_114",
+    "seed": 114,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P1 (pallet_01) and pallet P5 (pallet_05) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_05",
+      "box_01",
+      "forklift_02"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_01",
+      "end_id": "pallet_05"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_medium_114__multi_box_color_right",
+    "scene_id": "scene_open_staging_medium_114",
+    "seed": 114,
+    "split": "dev",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'cardboard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 3,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "box_01",
+      "box_04",
+      "box_06"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "cardboard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_medium_114__vis_rack_levels_unanswerable",
+    "scene_id": "scene_open_staging_medium_114",
+    "seed": 114,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_medium_114__vis_worker_helmet_check",
+    "scene_id": "scene_open_staging_medium_114",
+    "seed": 114,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_115__obj_count_pallet",
+    "scene_id": "scene_aisle_grid_high_115",
+    "seed": 115,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 8,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03",
+      "pallet_04",
+      "pallet_05",
+      "pallet_06",
+      "pallet_07",
+      "pallet_08"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_115__obj_attr_forklift_color",
+    "scene_id": "scene_aisle_grid_high_115",
+    "seed": 115,
+    "split": "dev",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "amber",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_115__spatial_worker_forklift_lr",
+    "scene_id": "scene_aisle_grid_high_115",
+    "seed": 115,
+    "split": "dev",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "right",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_115__zone_overlap_count",
+    "scene_id": "scene_aisle_grid_high_115",
+    "seed": 115,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 0,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_115__path_blocked_pallets",
+    "scene_id": "scene_aisle_grid_high_115",
+    "seed": 115,
+    "split": "dev",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P5 (pallet_05) and pallet P7 (pallet_07) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_05",
+      "pallet_07",
+      "forklift_03",
+      "pallet_04",
+      "rack_03",
+      "rack_06",
+      "worker_04"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_05",
+      "end_id": "pallet_07"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_115__multi_box_color_right",
+    "scene_id": "scene_aisle_grid_high_115",
+    "seed": 115,
+    "split": "dev",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'blue_fragile' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 1,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "box_01"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "blue_fragile",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_115__vis_rack_levels_unanswerable",
+    "scene_id": "scene_aisle_grid_high_115",
+    "seed": 115,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_high_115__vis_worker_helmet_check",
+    "scene_id": "scene_aisle_grid_high_115",
+    "seed": 115,
+    "split": "dev",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_116__obj_count_pallet",
+    "scene_id": "scene_cross_dock_high_116",
+    "seed": 116,
+    "split": "eval",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 8,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03",
+      "pallet_04",
+      "pallet_05",
+      "pallet_06",
+      "pallet_07",
+      "pallet_08"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_116__obj_attr_forklift_color",
+    "scene_id": "scene_cross_dock_high_116",
+    "seed": 116,
+    "split": "eval",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "red",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_116__spatial_worker_forklift_lr",
+    "scene_id": "scene_cross_dock_high_116",
+    "seed": 116,
+    "split": "eval",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "right",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_116__dist_nearest_pallet",
+    "scene_id": "scene_cross_dock_high_116",
+    "seed": 116,
+    "split": "eval",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_02",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_02"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 171.361,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_cross_dock_high_116__zone_overlap_count",
+    "scene_id": "scene_cross_dock_high_116",
+    "seed": 116,
+    "split": "eval",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 3,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01",
+      "box_11",
+      "pallet_07",
+      "rack_06"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_116__path_blocked_pallets",
+    "scene_id": "scene_cross_dock_high_116",
+    "seed": 116,
+    "split": "eval",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P3 (pallet_03) and pallet P6 (pallet_06) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_03",
+      "pallet_06",
+      "box_04",
+      "box_07",
+      "box_08",
+      "pallet_02",
+      "pallet_08",
+      "worker_03"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_03",
+      "end_id": "pallet_06"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_116__multi_box_color_right",
+    "scene_id": "scene_cross_dock_high_116",
+    "seed": 116,
+    "split": "eval",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'blue_fragile' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 5,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "box_01",
+      "box_05",
+      "box_08",
+      "box_09",
+      "box_11"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "blue_fragile",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_116__vis_rack_levels_unanswerable",
+    "scene_id": "scene_cross_dock_high_116",
+    "seed": 116,
+    "split": "eval",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_high_116__vis_worker_helmet_check",
+    "scene_id": "scene_cross_dock_high_116",
+    "seed": 116,
+    "split": "eval",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": false,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_117__obj_count_pallet",
+    "scene_id": "scene_open_staging_high_117",
+    "seed": 117,
+    "split": "eval",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 8,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03",
+      "pallet_04",
+      "pallet_05",
+      "pallet_06",
+      "pallet_07",
+      "pallet_08"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_117__obj_attr_forklift_color",
+    "scene_id": "scene_open_staging_high_117",
+    "seed": 117,
+    "split": "eval",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "red",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_117__spatial_worker_forklift_lr",
+    "scene_id": "scene_open_staging_high_117",
+    "seed": 117,
+    "split": "eval",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "right",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_117__dist_nearest_pallet",
+    "scene_id": "scene_open_staging_high_117",
+    "seed": 117,
+    "split": "eval",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_01",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_01"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 116.668,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_open_staging_high_117__zone_overlap_count",
+    "scene_id": "scene_open_staging_high_117",
+    "seed": 117,
+    "split": "eval",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 0,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_117__path_blocked_pallets",
+    "scene_id": "scene_open_staging_high_117",
+    "seed": 117,
+    "split": "eval",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P1 (pallet_01) and pallet P7 (pallet_07) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_07",
+      "box_02",
+      "box_04",
+      "box_09",
+      "box_11",
+      "obstacle_03",
+      "obstacle_04"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_01",
+      "end_id": "pallet_07"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_117__multi_box_color_right",
+    "scene_id": "scene_open_staging_high_117",
+    "seed": 117,
+    "split": "eval",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'cardboard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 4,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "box_01",
+      "box_05",
+      "box_09",
+      "box_12"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "cardboard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_117__vis_rack_levels_unanswerable",
+    "scene_id": "scene_open_staging_high_117",
+    "seed": 117,
+    "split": "eval",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_open_staging_high_117__vis_worker_helmet_check",
+    "scene_id": "scene_open_staging_high_117",
+    "seed": 117,
+    "split": "eval",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": false,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_118__obj_count_pallet",
+    "scene_id": "scene_aisle_grid_low_118",
+    "seed": 118,
+    "split": "held_out",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 3,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_118__obj_attr_forklift_color",
+    "scene_id": "scene_aisle_grid_low_118",
+    "seed": 118,
+    "split": "held_out",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "red",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_118__spatial_worker_forklift_lr",
+    "scene_id": "scene_aisle_grid_low_118",
+    "seed": 118,
+    "split": "held_out",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "left",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_118__dist_nearest_pallet",
+    "scene_id": "scene_aisle_grid_low_118",
+    "seed": 118,
+    "split": "held_out",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_02",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_02"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 150.593,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_aisle_grid_low_118__zone_overlap_count",
+    "scene_id": "scene_aisle_grid_low_118",
+    "seed": 118,
+    "split": "held_out",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 1,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01",
+      "box_02"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_118__path_blocked_pallets",
+    "scene_id": "scene_aisle_grid_low_118",
+    "seed": 118,
+    "split": "held_out",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P1 (pallet_01) and pallet P3 (pallet_03) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_03",
+      "rack_02"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_01",
+      "end_id": "pallet_03"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_118__multi_box_color_right",
+    "scene_id": "scene_aisle_grid_low_118",
+    "seed": 118,
+    "split": "held_out",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'cardboard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 0,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "cardboard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_118__vis_rack_levels_unanswerable",
+    "scene_id": "scene_aisle_grid_low_118",
+    "seed": 118,
+    "split": "held_out",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_aisle_grid_low_118__vis_worker_helmet_check",
+    "scene_id": "scene_aisle_grid_low_118",
+    "seed": 118,
+    "split": "held_out",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_119__obj_count_pallet",
+    "scene_id": "scene_cross_dock_low_119",
+    "seed": 119,
+    "split": "held_out",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "How many visible pallets are present in the warehouse scene?",
+    "ground_truth": 3,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_01",
+      "pallet_02",
+      "pallet_03"
+    ],
+    "query_spec": {
+      "type": "count_category",
+      "category": "pallet"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_119__obj_attr_forklift_color",
+    "scene_id": "scene_cross_dock_low_119",
+    "seed": 119,
+    "split": "held_out",
+    "category": "object_and_attribute",
+    "difficulty": "easy",
+    "question": "What color is forklift F1 (forklift_01)?",
+    "ground_truth": "red",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "forklift_01",
+      "attribute": "color"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_119__spatial_worker_forklift_lr",
+    "scene_id": "scene_cross_dock_low_119",
+    "seed": 119,
+    "split": "held_out",
+    "category": "spatial_relationships",
+    "difficulty": "medium",
+    "question": "Is worker K1 (worker_01) to the left or right of forklift F1 (forklift_01)?",
+    "ground_truth": "left",
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01",
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "relative_position",
+      "target_id": "worker_01",
+      "reference_id": "forklift_01",
+      "axis": "horizontal",
+      "margin": 16.0
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_119__dist_nearest_pallet",
+    "scene_id": "scene_cross_dock_low_119",
+    "seed": 119,
+    "split": "held_out",
+    "category": "distance_and_geometric",
+    "difficulty": "medium",
+    "question": "Which pallet ID is closest to forklift F1 (forklift_01)? Reply with its exact pallet object ID.",
+    "ground_truth": "pallet_03",
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01",
+      "pallet_03"
+    ],
+    "query_spec": {
+      "type": "nearest_object",
+      "reference_id": "forklift_01",
+      "candidate_category": "pallet",
+      "min_tie_gap": 10.0
+    },
+    "metadata": {
+      "distance_px": 409.825,
+      "is_ambiguous_tie": false
+    }
+  },
+  {
+    "task_id": "scene_cross_dock_low_119__zone_overlap_count",
+    "scene_id": "scene_cross_dock_low_119",
+    "seed": 119,
+    "split": "held_out",
+    "category": "zone_and_path",
+    "difficulty": "medium",
+    "question": "How many non-zone objects overlap safety zone Z1 (safety_zone_01)?",
+    "ground_truth": 0,
+    "answerable": true,
+    "evidence_ids": [
+      "safety_zone_01"
+    ],
+    "query_spec": {
+      "type": "zone_overlap_count",
+      "zone_id": "safety_zone_01"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_119__path_blocked_pallets",
+    "scene_id": "scene_cross_dock_low_119",
+    "seed": 119,
+    "split": "held_out",
+    "category": "zone_and_path",
+    "difficulty": "hard",
+    "question": "Is the straight-line path between pallet P2 (pallet_02) and pallet P3 (pallet_03) blocked by any solid object? Answer true or false.",
+    "ground_truth": true,
+    "answerable": true,
+    "evidence_ids": [
+      "pallet_02",
+      "pallet_03",
+      "obstacle_01"
+    ],
+    "query_spec": {
+      "type": "path_clear",
+      "start_id": "pallet_02",
+      "end_id": "pallet_03"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_119__multi_box_color_right",
+    "scene_id": "scene_cross_dock_low_119",
+    "seed": 119,
+    "split": "held_out",
+    "category": "multi_condition",
+    "difficulty": "hard",
+    "question": "How many visible boxes with color 'red_hazard' are located to the right of forklift F1 (forklift_01)?",
+    "ground_truth": 0,
+    "answerable": true,
+    "evidence_ids": [
+      "forklift_01"
+    ],
+    "query_spec": {
+      "type": "multi_condition_count",
+      "category": "box",
+      "attribute": "color",
+      "attribute_value": "red_hazard",
+      "reference_id": "forklift_01",
+      "relative_position": "right",
+      "axis": "horizontal"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_119__vis_rack_levels_unanswerable",
+    "scene_id": "scene_cross_dock_low_119",
+    "seed": 119,
+    "split": "held_out",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "hard",
+    "question": "How many vertical shelf levels does storage rack R1 (rack_01) have? If this cannot be determined from the 2D top-down image, mark answerable=false.",
+    "ground_truth": "insufficient_evidence",
+    "answerable": false,
+    "evidence_ids": [
+      "rack_01"
+    ],
+    "query_spec": {
+      "type": "object_attribute",
+      "object_id": "rack_01",
+      "attribute": "levels"
+    },
+    "metadata": {}
+  },
+  {
+    "task_id": "scene_cross_dock_low_119__vis_worker_helmet_check",
+    "scene_id": "scene_cross_dock_low_119",
+    "seed": 119,
+    "split": "held_out",
+    "category": "visibility_and_uncertainty",
+    "difficulty": "medium",
+    "question": "Is a safety helmet color visibly identifiable on worker K1 (worker_01)? Answer true or false.",
+    "ground_truth": false,
+    "answerable": true,
+    "evidence_ids": [
+      "worker_01"
+    ],
+    "query_spec": {
+      "type": "visibility_check",
+      "object_id": "worker_01",
+      "attribute": "helmet_color"
+    },
+    "metadata": {}
+  }
+]

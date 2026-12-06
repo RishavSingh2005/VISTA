@@ -1,0 +1,586 @@
+[
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__obj_count_pallet__rob_gaussian_blur",
+    "original_task_id": "scene_aisle_grid_low_100__obj_count_pallet",
+    "transform_type": "gaussian_blur",
+    "params": {
+      "radius": 2.0
+    },
+    "original_ground_truth": 3,
+    "expected_answerable": true,
+    "seed": 100,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__obj_count_pallet__gaussian_blur.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__obj_count_pallet__rob_brightness_variation",
+    "original_task_id": "scene_aisle_grid_low_100__obj_count_pallet",
+    "transform_type": "brightness_variation",
+    "params": {
+      "factor": 0.55
+    },
+    "original_ground_truth": 3,
+    "expected_answerable": true,
+    "seed": 100,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__obj_count_pallet__brightness_variation.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__obj_count_pallet__rob_partial_occlusion",
+    "original_task_id": "scene_aisle_grid_low_100__obj_count_pallet",
+    "transform_type": "partial_occlusion",
+    "params": {
+      "num_patches": 2,
+      "patch_size": 70
+    },
+    "original_ground_truth": 3,
+    "expected_answerable": true,
+    "seed": 100,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__obj_count_pallet__partial_occlusion.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__obj_count_pallet__rob_visual_clutter",
+    "original_task_id": "scene_aisle_grid_low_100__obj_count_pallet",
+    "transform_type": "visual_clutter",
+    "params": {
+      "num_marks": 18
+    },
+    "original_ground_truth": 3,
+    "expected_answerable": true,
+    "seed": 100,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__obj_count_pallet__visual_clutter.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__obj_count_pallet__rob_resolution_reduction",
+    "original_task_id": "scene_aisle_grid_low_100__obj_count_pallet",
+    "transform_type": "resolution_reduction",
+    "params": {
+      "scale": 0.35
+    },
+    "original_ground_truth": 3,
+    "expected_answerable": true,
+    "seed": 100,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__obj_count_pallet__resolution_reduction.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__obj_count_pallet__rob_gaussian_noise",
+    "original_task_id": "scene_aisle_grid_low_100__obj_count_pallet",
+    "transform_type": "gaussian_noise",
+    "params": {
+      "sigma": 18.0
+    },
+    "original_ground_truth": 3,
+    "expected_answerable": true,
+    "seed": 100,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__obj_count_pallet__gaussian_noise.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__obj_attr_forklift_color__rob_gaussian_blur",
+    "original_task_id": "scene_aisle_grid_low_100__obj_attr_forklift_color",
+    "transform_type": "gaussian_blur",
+    "params": {
+      "radius": 2.0
+    },
+    "original_ground_truth": "red",
+    "expected_answerable": true,
+    "seed": 101,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__obj_attr_forklift_color__gaussian_blur.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__obj_attr_forklift_color__rob_brightness_variation",
+    "original_task_id": "scene_aisle_grid_low_100__obj_attr_forklift_color",
+    "transform_type": "brightness_variation",
+    "params": {
+      "factor": 0.55
+    },
+    "original_ground_truth": "red",
+    "expected_answerable": true,
+    "seed": 101,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__obj_attr_forklift_color__brightness_variation.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__obj_attr_forklift_color__rob_partial_occlusion",
+    "original_task_id": "scene_aisle_grid_low_100__obj_attr_forklift_color",
+    "transform_type": "partial_occlusion",
+    "params": {
+      "num_patches": 2,
+      "patch_size": 70
+    },
+    "original_ground_truth": "red",
+    "expected_answerable": true,
+    "seed": 101,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__obj_attr_forklift_color__partial_occlusion.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__obj_attr_forklift_color__rob_visual_clutter",
+    "original_task_id": "scene_aisle_grid_low_100__obj_attr_forklift_color",
+    "transform_type": "visual_clutter",
+    "params": {
+      "num_marks": 18
+    },
+    "original_ground_truth": "red",
+    "expected_answerable": true,
+    "seed": 101,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__obj_attr_forklift_color__visual_clutter.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__obj_attr_forklift_color__rob_resolution_reduction",
+    "original_task_id": "scene_aisle_grid_low_100__obj_attr_forklift_color",
+    "transform_type": "resolution_reduction",
+    "params": {
+      "scale": 0.35
+    },
+    "original_ground_truth": "red",
+    "expected_answerable": true,
+    "seed": 101,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__obj_attr_forklift_color__resolution_reduction.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__obj_attr_forklift_color__rob_gaussian_noise",
+    "original_task_id": "scene_aisle_grid_low_100__obj_attr_forklift_color",
+    "transform_type": "gaussian_noise",
+    "params": {
+      "sigma": 18.0
+    },
+    "original_ground_truth": "red",
+    "expected_answerable": true,
+    "seed": 101,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__obj_attr_forklift_color__gaussian_noise.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__spatial_worker_forklift_lr__rob_gaussian_blur",
+    "original_task_id": "scene_aisle_grid_low_100__spatial_worker_forklift_lr",
+    "transform_type": "gaussian_blur",
+    "params": {
+      "radius": 2.0
+    },
+    "original_ground_truth": "left",
+    "expected_answerable": true,
+    "seed": 102,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__spatial_worker_forklift_lr__gaussian_blur.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__spatial_worker_forklift_lr__rob_brightness_variation",
+    "original_task_id": "scene_aisle_grid_low_100__spatial_worker_forklift_lr",
+    "transform_type": "brightness_variation",
+    "params": {
+      "factor": 0.55
+    },
+    "original_ground_truth": "left",
+    "expected_answerable": true,
+    "seed": 102,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__spatial_worker_forklift_lr__brightness_variation.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__spatial_worker_forklift_lr__rob_partial_occlusion",
+    "original_task_id": "scene_aisle_grid_low_100__spatial_worker_forklift_lr",
+    "transform_type": "partial_occlusion",
+    "params": {
+      "num_patches": 2,
+      "patch_size": 70
+    },
+    "original_ground_truth": "left",
+    "expected_answerable": true,
+    "seed": 102,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__spatial_worker_forklift_lr__partial_occlusion.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__spatial_worker_forklift_lr__rob_visual_clutter",
+    "original_task_id": "scene_aisle_grid_low_100__spatial_worker_forklift_lr",
+    "transform_type": "visual_clutter",
+    "params": {
+      "num_marks": 18
+    },
+    "original_ground_truth": "left",
+    "expected_answerable": true,
+    "seed": 102,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__spatial_worker_forklift_lr__visual_clutter.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__spatial_worker_forklift_lr__rob_resolution_reduction",
+    "original_task_id": "scene_aisle_grid_low_100__spatial_worker_forklift_lr",
+    "transform_type": "resolution_reduction",
+    "params": {
+      "scale": 0.35
+    },
+    "original_ground_truth": "left",
+    "expected_answerable": true,
+    "seed": 102,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__spatial_worker_forklift_lr__resolution_reduction.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__spatial_worker_forklift_lr__rob_gaussian_noise",
+    "original_task_id": "scene_aisle_grid_low_100__spatial_worker_forklift_lr",
+    "transform_type": "gaussian_noise",
+    "params": {
+      "sigma": 18.0
+    },
+    "original_ground_truth": "left",
+    "expected_answerable": true,
+    "seed": 102,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__spatial_worker_forklift_lr__gaussian_noise.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__dist_nearest_pallet__rob_gaussian_blur",
+    "original_task_id": "scene_aisle_grid_low_100__dist_nearest_pallet",
+    "transform_type": "gaussian_blur",
+    "params": {
+      "radius": 2.0
+    },
+    "original_ground_truth": "pallet_03",
+    "expected_answerable": true,
+    "seed": 103,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__dist_nearest_pallet__gaussian_blur.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__dist_nearest_pallet__rob_brightness_variation",
+    "original_task_id": "scene_aisle_grid_low_100__dist_nearest_pallet",
+    "transform_type": "brightness_variation",
+    "params": {
+      "factor": 0.55
+    },
+    "original_ground_truth": "pallet_03",
+    "expected_answerable": true,
+    "seed": 103,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__dist_nearest_pallet__brightness_variation.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__dist_nearest_pallet__rob_partial_occlusion",
+    "original_task_id": "scene_aisle_grid_low_100__dist_nearest_pallet",
+    "transform_type": "partial_occlusion",
+    "params": {
+      "num_patches": 2,
+      "patch_size": 70
+    },
+    "original_ground_truth": "pallet_03",
+    "expected_answerable": true,
+    "seed": 103,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__dist_nearest_pallet__partial_occlusion.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__dist_nearest_pallet__rob_visual_clutter",
+    "original_task_id": "scene_aisle_grid_low_100__dist_nearest_pallet",
+    "transform_type": "visual_clutter",
+    "params": {
+      "num_marks": 18
+    },
+    "original_ground_truth": "pallet_03",
+    "expected_answerable": true,
+    "seed": 103,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__dist_nearest_pallet__visual_clutter.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__dist_nearest_pallet__rob_resolution_reduction",
+    "original_task_id": "scene_aisle_grid_low_100__dist_nearest_pallet",
+    "transform_type": "resolution_reduction",
+    "params": {
+      "scale": 0.35
+    },
+    "original_ground_truth": "pallet_03",
+    "expected_answerable": true,
+    "seed": 103,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__dist_nearest_pallet__resolution_reduction.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__dist_nearest_pallet__rob_gaussian_noise",
+    "original_task_id": "scene_aisle_grid_low_100__dist_nearest_pallet",
+    "transform_type": "gaussian_noise",
+    "params": {
+      "sigma": 18.0
+    },
+    "original_ground_truth": "pallet_03",
+    "expected_answerable": true,
+    "seed": 103,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__dist_nearest_pallet__gaussian_noise.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__zone_overlap_count__rob_gaussian_blur",
+    "original_task_id": "scene_aisle_grid_low_100__zone_overlap_count",
+    "transform_type": "gaussian_blur",
+    "params": {
+      "radius": 2.0
+    },
+    "original_ground_truth": 0,
+    "expected_answerable": true,
+    "seed": 104,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__zone_overlap_count__gaussian_blur.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__zone_overlap_count__rob_brightness_variation",
+    "original_task_id": "scene_aisle_grid_low_100__zone_overlap_count",
+    "transform_type": "brightness_variation",
+    "params": {
+      "factor": 0.55
+    },
+    "original_ground_truth": 0,
+    "expected_answerable": true,
+    "seed": 104,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__zone_overlap_count__brightness_variation.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__zone_overlap_count__rob_partial_occlusion",
+    "original_task_id": "scene_aisle_grid_low_100__zone_overlap_count",
+    "transform_type": "partial_occlusion",
+    "params": {
+      "num_patches": 2,
+      "patch_size": 70
+    },
+    "original_ground_truth": 0,
+    "expected_answerable": true,
+    "seed": 104,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__zone_overlap_count__partial_occlusion.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__zone_overlap_count__rob_visual_clutter",
+    "original_task_id": "scene_aisle_grid_low_100__zone_overlap_count",
+    "transform_type": "visual_clutter",
+    "params": {
+      "num_marks": 18
+    },
+    "original_ground_truth": 0,
+    "expected_answerable": true,
+    "seed": 104,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__zone_overlap_count__visual_clutter.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__zone_overlap_count__rob_resolution_reduction",
+    "original_task_id": "scene_aisle_grid_low_100__zone_overlap_count",
+    "transform_type": "resolution_reduction",
+    "params": {
+      "scale": 0.35
+    },
+    "original_ground_truth": 0,
+    "expected_answerable": true,
+    "seed": 104,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__zone_overlap_count__resolution_reduction.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__zone_overlap_count__rob_gaussian_noise",
+    "original_task_id": "scene_aisle_grid_low_100__zone_overlap_count",
+    "transform_type": "gaussian_noise",
+    "params": {
+      "sigma": 18.0
+    },
+    "original_ground_truth": 0,
+    "expected_answerable": true,
+    "seed": 104,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__zone_overlap_count__gaussian_noise.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__path_blocked_pallets__rob_gaussian_blur",
+    "original_task_id": "scene_aisle_grid_low_100__path_blocked_pallets",
+    "transform_type": "gaussian_blur",
+    "params": {
+      "radius": 2.0
+    },
+    "original_ground_truth": true,
+    "expected_answerable": true,
+    "seed": 105,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__path_blocked_pallets__gaussian_blur.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__path_blocked_pallets__rob_brightness_variation",
+    "original_task_id": "scene_aisle_grid_low_100__path_blocked_pallets",
+    "transform_type": "brightness_variation",
+    "params": {
+      "factor": 0.55
+    },
+    "original_ground_truth": true,
+    "expected_answerable": true,
+    "seed": 105,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__path_blocked_pallets__brightness_variation.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__path_blocked_pallets__rob_partial_occlusion",
+    "original_task_id": "scene_aisle_grid_low_100__path_blocked_pallets",
+    "transform_type": "partial_occlusion",
+    "params": {
+      "num_patches": 2,
+      "patch_size": 70
+    },
+    "original_ground_truth": true,
+    "expected_answerable": true,
+    "seed": 105,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__path_blocked_pallets__partial_occlusion.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__path_blocked_pallets__rob_visual_clutter",
+    "original_task_id": "scene_aisle_grid_low_100__path_blocked_pallets",
+    "transform_type": "visual_clutter",
+    "params": {
+      "num_marks": 18
+    },
+    "original_ground_truth": true,
+    "expected_answerable": true,
+    "seed": 105,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__path_blocked_pallets__visual_clutter.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__path_blocked_pallets__rob_resolution_reduction",
+    "original_task_id": "scene_aisle_grid_low_100__path_blocked_pallets",
+    "transform_type": "resolution_reduction",
+    "params": {
+      "scale": 0.35
+    },
+    "original_ground_truth": true,
+    "expected_answerable": true,
+    "seed": 105,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__path_blocked_pallets__resolution_reduction.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__path_blocked_pallets__rob_gaussian_noise",
+    "original_task_id": "scene_aisle_grid_low_100__path_blocked_pallets",
+    "transform_type": "gaussian_noise",
+    "params": {
+      "sigma": 18.0
+    },
+    "original_ground_truth": true,
+    "expected_answerable": true,
+    "seed": 105,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__path_blocked_pallets__gaussian_noise.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__multi_box_color_right__rob_gaussian_blur",
+    "original_task_id": "scene_aisle_grid_low_100__multi_box_color_right",
+    "transform_type": "gaussian_blur",
+    "params": {
+      "radius": 2.0
+    },
+    "original_ground_truth": 1,
+    "expected_answerable": true,
+    "seed": 106,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__multi_box_color_right__gaussian_blur.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__multi_box_color_right__rob_brightness_variation",
+    "original_task_id": "scene_aisle_grid_low_100__multi_box_color_right",
+    "transform_type": "brightness_variation",
+    "params": {
+      "factor": 0.55
+    },
+    "original_ground_truth": 1,
+    "expected_answerable": true,
+    "seed": 106,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__multi_box_color_right__brightness_variation.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__multi_box_color_right__rob_partial_occlusion",
+    "original_task_id": "scene_aisle_grid_low_100__multi_box_color_right",
+    "transform_type": "partial_occlusion",
+    "params": {
+      "num_patches": 2,
+      "patch_size": 70
+    },
+    "original_ground_truth": 1,
+    "expected_answerable": true,
+    "seed": 106,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__multi_box_color_right__partial_occlusion.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__multi_box_color_right__rob_visual_clutter",
+    "original_task_id": "scene_aisle_grid_low_100__multi_box_color_right",
+    "transform_type": "visual_clutter",
+    "params": {
+      "num_marks": 18
+    },
+    "original_ground_truth": 1,
+    "expected_answerable": true,
+    "seed": 106,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__multi_box_color_right__visual_clutter.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__multi_box_color_right__rob_resolution_reduction",
+    "original_task_id": "scene_aisle_grid_low_100__multi_box_color_right",
+    "transform_type": "resolution_reduction",
+    "params": {
+      "scale": 0.35
+    },
+    "original_ground_truth": 1,
+    "expected_answerable": true,
+    "seed": 106,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__multi_box_color_right__resolution_reduction.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__multi_box_color_right__rob_gaussian_noise",
+    "original_task_id": "scene_aisle_grid_low_100__multi_box_color_right",
+    "transform_type": "gaussian_noise",
+    "params": {
+      "sigma": 18.0
+    },
+    "original_ground_truth": 1,
+    "expected_answerable": true,
+    "seed": 106,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__multi_box_color_right__gaussian_noise.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__vis_worker_helmet_check__rob_gaussian_blur",
+    "original_task_id": "scene_aisle_grid_low_100__vis_worker_helmet_check",
+    "transform_type": "gaussian_blur",
+    "params": {
+      "radius": 2.0
+    },
+    "original_ground_truth": true,
+    "expected_answerable": true,
+    "seed": 107,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__vis_worker_helmet_check__gaussian_blur.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__vis_worker_helmet_check__rob_brightness_variation",
+    "original_task_id": "scene_aisle_grid_low_100__vis_worker_helmet_check",
+    "transform_type": "brightness_variation",
+    "params": {
+      "factor": 0.55
+    },
+    "original_ground_truth": true,
+    "expected_answerable": true,
+    "seed": 107,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__vis_worker_helmet_check__brightness_variation.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__vis_worker_helmet_check__rob_partial_occlusion",
+    "original_task_id": "scene_aisle_grid_low_100__vis_worker_helmet_check",
+    "transform_type": "partial_occlusion",
+    "params": {
+      "num_patches": 2,
+      "patch_size": 70
+    },
+    "original_ground_truth": true,
+    "expected_answerable": true,
+    "seed": 107,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__vis_worker_helmet_check__partial_occlusion.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__vis_worker_helmet_check__rob_visual_clutter",
+    "original_task_id": "scene_aisle_grid_low_100__vis_worker_helmet_check",
+    "transform_type": "visual_clutter",
+    "params": {
+      "num_marks": 18
+    },
+    "original_ground_truth": true,
+    "expected_answerable": true,
+    "seed": 107,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__vis_worker_helmet_check__visual_clutter.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__vis_worker_helmet_check__rob_resolution_reduction",
+    "original_task_id": "scene_aisle_grid_low_100__vis_worker_helmet_check",
+    "transform_type": "resolution_reduction",
+    "params": {
+      "scale": 0.35
+    },
+    "original_ground_truth": true,
+    "expected_answerable": true,
+    "seed": 107,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__vis_worker_helmet_check__resolution_reduction.png"
+  },
+  {
+    "transformed_task_id": "scene_aisle_grid_low_100__vis_worker_helmet_check__rob_gaussian_noise",
+    "original_task_id": "scene_aisle_grid_low_100__vis_worker_helmet_check",
+    "transform_type": "gaussian_noise",
+    "params": {
+      "sigma": 18.0
+    },
+    "original_ground_truth": true,
+    "expected_answerable": true,
+    "seed": 107,
+    "image_path": "C:\\Users\\asus\\OneDrive\\Desktop\\VISTA_SUBMISSION_002\\VISTA\\data\\images\\robustness\\scene_aisle_grid_low_100__vis_worker_helmet_check__gaussian_noise.png"
+  }
+]
